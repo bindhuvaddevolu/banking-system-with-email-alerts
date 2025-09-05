@@ -2,7 +2,7 @@ import smtplib # simple mail transfer protocal
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 SENDER_EMAIL = "himabindhuvaddevolu@gmail.com"
-SENDER_PASSWORD = "dqua almb cmtm dbml"
+SENDER_PASSWORD = "# Enter password"
 # configurations
 SMTP_SERVER = 'smtp.gmail.com'
 SMTP_PORT = 587
@@ -23,4 +23,5 @@ def single_sender(to_email: str, subject: str, body:str = None):
         print(f"email send successfully to {to_email}")
     except Exception as e:
         print(f"Failed to send email to {to_email}. Error: {e}")
+
 
