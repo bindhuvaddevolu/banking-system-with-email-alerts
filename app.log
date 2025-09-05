@@ -1,0 +1,22 @@
+[2025-09-04 13:05:40,767 - INFO-] - Welcome to the online codegnan Banking
+[2025-09-04 13:05:47,587 - INFO-] - User credentials are 12345 and 6789
+[2025-09-04 13:05:47,588 - DEBUG-] - User in login page
+[2025-09-04 13:05:47,588 - INFO-] - User successfully logined
+[2025-09-04 13:05:47,589 - INFO-] - ('1. Balance\n', '2. Withdraw\n', '3. Deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-09-04 13:05:51,459 - INFO-] - Selected operation is-1. Balance
+
+[2025-09-04 13:05:51,459 - INFO-] - User in login page
+[2025-09-04 13:05:51,459 - INFO-] - 12345 current balance is 10000
+[2025-09-04 13:05:55,961 - INFO-] - Email alert sent to himabindhuvaddevolu@gmail.com
+[2025-09-04 13:05:55,962 - DEBUG-] - User in login page
+[2025-09-04 13:05:55,964 - INFO-] - User successfully logined
+[2025-09-04 13:05:55,968 - INFO-] - ('1. Balance\n', '2. Withdraw\n', '3. Deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-09-04 13:06:05,196 - INFO-] - Selected operation is-4. Transfer
+
+[2025-09-04 13:06:05,197 - INFO-] - User in transfer page
+[2025-09-04 13:06:11,509 - INFO-] - 2000 transferred successfully. Current balance: 8000
+[2025-09-04 13:06:15,539 - INFO-] - Email alert sent to himabindhuvaddevolu@gmail.com
+[2025-09-04 13:06:19,444 - INFO-] - Email alert sent to bindhuvaddedvolu@gmail.com
+[2025-09-04 13:06:19,444 - DEBUG-] - User in login page
+[2025-09-04 13:06:19,444 - INFO-] - User successfully logined
+[2025-09-04 13:06:19,446 - INFO-] - ('1. Balance\n', '2. Withdraw\n', '3. Deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
